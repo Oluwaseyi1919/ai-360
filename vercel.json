@@ -1,0 +1,15 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/terms",
+      "destination": "/?modal=terms",
+      "permanent": false
+    },
+    {
+      "source": "/privacy",
+      "destination": "/?modal=privacy",
+      "permanent": false
+    }
+  ]
+}
